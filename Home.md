@@ -1,5 +1,7 @@
 Welcome to the Hanmo-front wiki!
 
+[Hanmo-wiki](https://github.com/DevOpsSociety/Hanmo/wiki)
+
 # 프로젝트 개요
 * 프로젝트 선택배경  <br/>
 : 학기 초 활발하게 이루어지는 과팅이 시간이 지나면서 관심이 줄어들면서, <br/>
